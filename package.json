@@ -16,10 +16,8 @@
   ],
   "scripts": {
     "clean": "rimraf dist && rimraf tsconfig.tsbuildinfo",
-    "build": "yarn clean && yarn compile",
     "compile": "tsc -p tsconfig.json -outDir ./dist",
     "test": "jest",
-    "prepublish": "yarn build",
     "lint": "eslint \"./src/**/*.{ts,tsx}\" --max-warnings=0"
   },
   "dependencies": {

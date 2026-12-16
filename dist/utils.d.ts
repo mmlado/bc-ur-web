@@ -1,0 +1,11 @@
+/// <reference types="node" />
+export declare const sha256Hash: (data: Buffer | string) => Buffer;
+export declare const partition: (s: string, n: number) => string[];
+export declare const split: (s: Buffer, length: number) => [Buffer, Buffer];
+export declare const getCRC: (message: Buffer) => number;
+export declare const getCRCHex: (message: Buffer) => string;
+export declare const toUint32: (number: number) => number;
+export declare const intToBytes: (num: number) => Buffer;
+export declare const isURType: (type: string) => boolean;
+export declare const hasPrefix: (s: string, prefix: string) => boolean;
+export declare const bufferXOR: (a: Buffer, b: Buffer) => Buffer;
